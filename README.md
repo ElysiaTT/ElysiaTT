@@ -22,8 +22,9 @@
 #### **[OmniPresent](https://arxiv.org/abs/2607.02590)** | Generating Coherent Presentation Suites from Scientific Papers
 - **arXiv preprint (2026).** I contributed to the system that generates project websites, slides, posters, and videos from scientific papers. I designed OmniPreBench to evaluate the results. [Project](https://mqleet.github.io/OmniPresent_Page/)
 
-#### **SkillTTT-Embodied** | Deployment-Time Skill Adaptation
-- I built a prototype that learns a grasp correction from successful recovery demonstrations while keeping the base policy fixed.
+#### **SkillTTT-Embodied** | Diagnostic Routing for Test-Time Skill Adaptation
+- Designed a diagnostic router that identifies manipulation failure causes using symbolic preconditions, expected effects, and execution feedback to guide replanning, action model revision, or skill adaptation.
+- Developed lightweight skill-specific adapters that learn from verified recovery trajectories while keeping the base policy frozen, targeting cross-task transfer and skill retention.
 
 ---
 
@@ -36,8 +37,8 @@
 
 ### 🏆 Honors & Experience
 
-- **Research for StepFun** (Nov 2026–present). Task generation and automated verification for agent post-training in robotics and electronic design automation.
-- **Robotics AI Intern, Nanjing Zhenshi Technology** (May–Aug 2026). Deployed π0.5 on a TB6-R5 robot and built a LeRobot v3 dataset for four tabletop tasks.
+- **Research Collaboration with StepFun** (Nov 2026–present). Task generation and automated verification for agent post-training in robotics and electronic design automation.
+- **Robotics AI Intern, Nanjing Zhenshi Technology** (May–Aug 2026). Deployed π0.5 on a TB6-R5 robot and built a LeRobot v3 dataset for four tabletop tasks. The robot succeeded in 13 of 20 physical trials (65%).
 - **Researcher, Shanghai Jiao Tong University** (Jul 2025–Mar 2026). Worked on Paper2Rebuttal and OmniPresent with Zhipeng Zhang.
 - **[AI Group](https://unique-ailab.github.io/) Lead** @ [HUST Unique Studio](https://hustunique.com/) (Jun 2025–Jun 2026). Led weekly paper discussions and technical seminars.
 - **Summer Program Honor Prize** @ National University of Singapore (2024).
