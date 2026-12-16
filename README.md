@@ -5,10 +5,10 @@
 </div>
 <br>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=2000&color=00BFFF&vCenter=true&width=900&repeat=true&lines=%F0%9F%94%AC+VLA+models+for+robotic+manipulation.%3B%F0%9F%A4%96+Deployment-time+adaptation+and+humanoid+motion+tracking.%3B%F0%9F%8E%93+Computer+science+undergraduate+at+HUST.)](https://github.com/ElysiaTT)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=2000&color=00BFFF&vCenter=true&width=900&repeat=true&lines=%F0%9F%94%AC+VLA+models+for+robotic+manipulation.%3B%F0%9F%A4%96+Deployment-time+skill+adaptation+and+cross-task+transfer.%3B%F0%9F%8E%93+Computer+science+undergraduate+at+HUST.)](https://github.com/ElysiaTT)
 
 - 🔍 **Research Interests**
-  - **Robot Learning** · Vision-language-action (VLA) models, robotic manipulation, and humanoid motion tracking.
+  - **Robot Learning** · Vision-language-action (VLA) models for robotic manipulation.
   - **Deployment-Time Adaptation** · Learning from successful recoveries while preserving the robot’s existing skills.
 
 ---
@@ -22,7 +22,7 @@
 #### **[OmniPresent](https://arxiv.org/abs/2607.02590)** | Generating Coherent Presentation Suites from Scientific Papers
 - **arXiv preprint (2026).** I contributed to the system that generates project websites, slides, posters, and videos from scientific papers. I designed OmniPreBench to evaluate the results. [Project](https://mqleet.github.io/OmniPresent_Page/)
 
-#### **SkillTTT-Embodied** | Diagnostic Routing for Test-Time Skill Adaptation
+#### **SkillTTT-Embodied** | Diagnostic Routing for Skill Adaptation
 - Designed a diagnostic router that identifies manipulation failure causes using symbolic preconditions, expected effects, and execution feedback to guide replanning, action model revision, or skill adaptation.
 - Developed lightweight skill-specific adapters that learn from verified recovery trajectories while keeping the base policy frozen, targeting cross-task transfer and skill retention.
 
