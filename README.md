@@ -5,7 +5,7 @@
 </div>
 <br>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=2000&color=00BFFF&vCenter=true&width=900&repeat=true&lines=%F0%9F%94%AC+VLA+models+for+robotic+manipulation.%3B%F0%9F%A4%96+Deployment-time+adaptation+and+humanoid+motion+tracking.%3B%F0%9F%93%84+Paper2Rebuttal+%28ACL+2026%29+and+OmniPresent+%28arXiv%29.%3B%F0%9F%8E%93+Computer+science+undergraduate+at+HUST.)](https://github.com/ElysiaTT)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=2000&color=00BFFF&vCenter=true&width=900&repeat=true&lines=%F0%9F%94%AC+VLA+models+for+robotic+manipulation.%3B%F0%9F%A4%96+Deployment-time+adaptation+and+humanoid+motion+tracking.%3B%F0%9F%8E%93+Computer+science+undergraduate+at+HUST.)](https://github.com/ElysiaTT)
 
 - 🔍 **Research Interests**
   - **Robot Learning** · Vision-language-action (VLA) models, robotic manipulation, and humanoid motion tracking.
